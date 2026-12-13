@@ -1,0 +1,355 @@
+{
+ "version": 1,
+ "base": "https://raw.githubusercontent.com/kyorengg-bit/stargazing-data/main/packs/",
+ "packs": [
+  {
+   "id": "sky-1",
+   "group": "sky",
+   "part": 1,
+   "parts": 1,
+   "en": "Galaxies, nebulae, asteroids, exoplanets and sky cultures",
+   "hi": "मंदाकिनियाँ, नीहारिकाएँ, क्षुद्रग्रह, बाह्यग्रह और आकाश संस्कृतियाँ",
+   "file": "stargazing-pack-sky-1.zip",
+   "bytes": 19036108,
+   "sha256": "03aa40bcb654a0322eaa1196fe83a179a54d00470e833749caf0497904a10362",
+   "files": 644,
+   "orders": [
+    -1,
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "planets-1",
+   "group": "planets",
+   "part": 1,
+   "parts": 4,
+   "en": "Planet and moon maps (3D globes)",
+   "hi": "ग्रहों और चंद्रमाओं के नक्शे (3D गोले)",
+   "file": "stargazing-pack-planets-1.zip",
+   "bytes": 47315807,
+   "sha256": "e0abedee5f593eb363c5a89ddedf0c4fe4373a2a8ecee88889f569f9f0eef20d",
+   "files": 867,
+   "orders": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "planets-2",
+   "group": "planets",
+   "part": 2,
+   "parts": 4,
+   "en": "Planet and moon maps (3D globes)",
+   "hi": "ग्रहों और चंद्रमाओं के नक्शे (3D गोले)",
+   "file": "stargazing-pack-planets-2.zip",
+   "bytes": 47263025,
+   "sha256": "2576c8c607c41acfd7c1397bd7a94b471d95eeda47cd7c6637bf6628461069d1",
+   "files": 880,
+   "orders": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "planets-3",
+   "group": "planets",
+   "part": 3,
+   "parts": 4,
+   "en": "Planet and moon maps (3D globes)",
+   "hi": "ग्रहों और चंद्रमाओं के नक्शे (3D गोले)",
+   "file": "stargazing-pack-planets-3.zip",
+   "bytes": 47294364,
+   "sha256": "62f9133d1c22569b2e8f9db2242daee94d9f2b528146af793bc54a04c090aadf",
+   "files": 756,
+   "orders": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "planets-4",
+   "group": "planets",
+   "part": 4,
+   "parts": 4,
+   "en": "Planet and moon maps (3D globes)",
+   "hi": "ग्रहों और चंद्रमाओं के नक्शे (3D गोले)",
+   "file": "stargazing-pack-planets-4.zip",
+   "bytes": 1731782,
+   "sha256": "33c7dd2f7f25edd093e6289862af3116e0d0881f7e31fe905e7a6b5ce80ad82e",
+   "files": 39,
+   "orders": [
+    3
+   ]
+  },
+  {
+   "id": "stars-1",
+   "group": "stars",
+   "part": 1,
+   "parts": 16,
+   "en": "Faint stars",
+   "hi": "धुंधले तारे",
+   "file": "stargazing-pack-stars-1.zip",
+   "bytes": 47249412,
+   "sha256": "842d70babbf67335540950ed82e3441241a9d3ec200afce55fcd9a441ef1d66c",
+   "files": 629,
+   "orders": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "stars-2",
+   "group": "stars",
+   "part": 2,
+   "parts": 16,
+   "en": "Faint stars",
+   "hi": "धुंधले तारे",
+   "file": "stargazing-pack-stars-2.zip",
+   "bytes": 47271235,
+   "sha256": "6a3dd61bee82a625d52da1ad2a30b80ed49075b43488921ce4550f286e82d9c4",
+   "files": 755,
+   "orders": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "stars-3",
+   "group": "stars",
+   "part": 3,
+   "parts": 16,
+   "en": "Faint stars",
+   "hi": "धुंधले तारे",
+   "file": "stargazing-pack-stars-3.zip",
+   "bytes": 47320458,
+   "sha256": "01c65f38cfc1bd50c120f930ebcf206f8446ace8a6c750aa59e0d56c175d47bc",
+   "files": 935,
+   "orders": [
+    4
+   ]
+  },
+  {
+   "id": "stars-4",
+   "group": "stars",
+   "part": 4,
+   "parts": 16,
+   "en": "Faint stars",
+   "hi": "धुंधले तारे",
+   "file": "stargazing-pack-stars-4.zip",
+   "bytes": 47310909,
+   "sha256": "a38e6df6dcf539ac48fe9ea8103f557dbee10b5c2409bf8e4850aaa9a005ecb8",
+   "files": 877,
+   "orders": [
+    4
+   ]
+  },
+  {
+   "id": "stars-5",
+   "group": "stars",
+   "part": 5,
+   "parts": 16,
+   "en": "Faint stars",
+   "hi": "धुंधले तारे",
+   "file": "stargazing-pack-stars-5.zip",
+   "bytes": 47299898,
+   "sha256": "79af99585f0dee5ee1f06791f87cf7bd0ef226ed26e7a4d021f1a2eea1179bcf",
+   "files": 825,
+   "orders": [
+    4
+   ]
+  },
+  {
+   "id": "stars-6",
+   "group": "stars",
+   "part": 6,
+   "parts": 16,
+   "en": "Faint stars",
+   "hi": "धुंधले तारे",
+   "file": "stargazing-pack-stars-6.zip",
+   "bytes": 47466775,
+   "sha256": "eedd2abf9537c44eb31fc155e2595ac7f1405e711d9f74b0af27c2834bbe84d0",
+   "files": 1907,
+   "orders": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "stars-7",
+   "group": "stars",
+   "part": 7,
+   "parts": 16,
+   "en": "Faint stars",
+   "hi": "धुंधले तारे",
+   "file": "stargazing-pack-stars-7.zip",
+   "bytes": 47389405,
+   "sha256": "3ac442c01c34d789584c50df3a86033d47e8bed85bded85f45fc67e55eab0be7",
+   "files": 1379,
+   "orders": [
+    5
+   ]
+  },
+  {
+   "id": "stars-8",
+   "group": "stars",
+   "part": 8,
+   "parts": 16,
+   "en": "Faint stars",
+   "hi": "धुंधले तारे",
+   "file": "stargazing-pack-stars-8.zip",
+   "bytes": 47346454,
+   "sha256": "e8716385f6b07ccbf371adb5c1372000be1bc85bed29763b52244b08f9632b8e",
+   "files": 1232,
+   "orders": [
+    5
+   ]
+  },
+  {
+   "id": "stars-9",
+   "group": "stars",
+   "part": 9,
+   "parts": 16,
+   "en": "Faint stars",
+   "hi": "धुंधले तारे",
+   "file": "stargazing-pack-stars-9.zip",
+   "bytes": 47407838,
+   "sha256": "1084531dc552453914931caa6a197202f189f8e95ae8ec28becd9e90ae6c2c8f",
+   "files": 1481,
+   "orders": [
+    5
+   ]
+  },
+  {
+   "id": "stars-10",
+   "group": "stars",
+   "part": 10,
+   "parts": 16,
+   "en": "Faint stars",
+   "hi": "धुंधले तारे",
+   "file": "stargazing-pack-stars-10.zip",
+   "bytes": 47304309,
+   "sha256": "c06b86b81542330310d171bcdaf6e1c135b5f74d231c8eb7fe73b5cf3425d795",
+   "files": 990,
+   "orders": [
+    5
+   ]
+  },
+  {
+   "id": "stars-11",
+   "group": "stars",
+   "part": 11,
+   "parts": 16,
+   "en": "Faint stars",
+   "hi": "धुंधले तारे",
+   "file": "stargazing-pack-stars-11.zip",
+   "bytes": 47619602,
+   "sha256": "ab995fa3776f07b9cc14315eff3182f08f50f5ffcbf9fd60f159b2efe4c71db5",
+   "files": 2738,
+   "orders": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "stars-12",
+   "group": "stars",
+   "part": 12,
+   "parts": 16,
+   "en": "Faint stars",
+   "hi": "धुंधले तारे",
+   "file": "stargazing-pack-stars-12.zip",
+   "bytes": 47628302,
+   "sha256": "575032296f49c7bf842c86f1733a3ce7d0545fc2043eed070be25a5887626a0f",
+   "files": 2989,
+   "orders": [
+    6
+   ]
+  },
+  {
+   "id": "stars-13",
+   "group": "stars",
+   "part": 13,
+   "parts": 16,
+   "en": "Faint stars",
+   "hi": "धुंधले तारे",
+   "file": "stargazing-pack-stars-13.zip",
+   "bytes": 47522783,
+   "sha256": "6785b071ae102fa47510fcf56bfd73be500bf2194356b0ba8a75f5e94ee3c444",
+   "files": 2135,
+   "orders": [
+    6
+   ]
+  },
+  {
+   "id": "stars-14",
+   "group": "stars",
+   "part": 14,
+   "parts": 16,
+   "en": "Faint stars",
+   "hi": "धुंधले तारे",
+   "file": "stargazing-pack-stars-14.zip",
+   "bytes": 47538724,
+   "sha256": "885a42d492787a3d409840156dffafd4f9555fab219ae32d7c3d585a1ad2fa2a",
+   "files": 2263,
+   "orders": [
+    6
+   ]
+  },
+  {
+   "id": "stars-15",
+   "group": "stars",
+   "part": 15,
+   "parts": 16,
+   "en": "Faint stars",
+   "hi": "धुंधले तारे",
+   "file": "stargazing-pack-stars-15.zip",
+   "bytes": 47541053,
+   "sha256": "a94dbfb0d3128d34831352e36e1174fe3540bd39c2271b190d2d4218ee6491a6",
+   "files": 2268,
+   "orders": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "stars-16",
+   "group": "stars",
+   "part": 16,
+   "parts": 16,
+   "en": "Faint stars",
+   "hi": "धुंधले तारे",
+   "file": "stargazing-pack-stars-16.zip",
+   "bytes": 23173874,
+   "sha256": "5f5e0eff157dcaebbba7a99daa89eedddff3ebc84735122d3aacc5bb5fe5d3b3",
+   "files": 2935,
+   "orders": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "photos-1",
+   "group": "photos",
+   "part": 1,
+   "parts": 1,
+   "en": "Offline whole-sky photos",
+   "hi": "ऑफ़लाइन पूरे आकाश की तस्वीरें",
+   "file": "stargazing-pack-photos-1.zip",
+   "bytes": 45100120,
+   "sha256": "91566fcea81e7e34f37da9b7748e060950c0338d60888c363d40083369de335c",
+   "files": 1022,
+   "orders": [
+    -1,
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ ]
+}
